@@ -1,3 +1,4 @@
+## Code
 |Identifier|Naming|
 |--|--|
 |Type (Class, Enum, ...) |PascalCase|
@@ -13,7 +14,7 @@
 |Enum Members|PascalCase|
 |Local Funcions|PascalCase|
 
-
+## Git
 Refactoring Branches:
 - For new features:
 `ref/feature/<FEATURE_NAME>`
