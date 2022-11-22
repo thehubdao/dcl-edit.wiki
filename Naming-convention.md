@@ -13,3 +13,13 @@
 |Enum Members|PascalCase|
 |Local Funcions|PascalCase|
 
+
+Refactoring Branches:
+- For new features:
+`ref/feature/<FEATURE_NAME>`
+- For bugfixes:
+`ref/bug/<BUG_NAME>`
+- separate words with underscores: `feature_name_or_description`
+
+
+
