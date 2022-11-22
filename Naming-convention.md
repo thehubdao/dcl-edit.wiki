@@ -22,5 +22,8 @@ Refactoring Branches:
 `ref/bug/<BUG_NAME>`
 - separate words with underscores: `feature_name_or_description`
 
+Example:
+`ref/feature/asset_manager_system`
+
 
 
