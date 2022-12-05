@@ -16,6 +16,7 @@
 
 ## Git
 Refactoring Branches:
+- All lower case
 - For new features:
 `ref/feature/<FEATURE_NAME>`
 - For bugfixes:
